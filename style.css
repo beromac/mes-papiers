@@ -1,0 +1,27 @@
+:root{--bg:#f3f5f8;--card:#fff;--txt:#17212e;--mut:#5d6a7a;--acc:#1d4e89;--line:#d9dfe7}
+@media(prefers-color-scheme:dark){:root{--bg:#11161d;--card:#1b232e;--txt:#e8edf3;--mut:#9aa7b8;--acc:#3d7fc4;--line:#303b4a}}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;font:16px/1.45 system-ui,sans-serif;background:var(--bg);color:var(--txt)}
+header{display:flex;gap:10px;align-items:center;padding:10px 16px;background:#1d4e89;color:#fff;position:sticky;top:0;z-index:1}
+header h1{font-size:1.15rem;margin:0;flex:1}
+header button{background:transparent;border-color:#ffffff66;color:#fff}
+main{max-width:900px;margin:auto;padding:16px}
+button{font:inherit;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--txt);cursor:pointer}
+button.primary{background:var(--acc);border-color:var(--acc);color:#fff}
+button.danger{color:#d0342c}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin:12px 0}
+.folder{padding:0;overflow:hidden;text-align:left;border-radius:12px}
+.folder img,.noimg{width:100%;aspect-ratio:4/3;object-fit:cover;display:flex;align-items:center;justify-content:center;font-size:3rem;background:var(--line)}
+.folder div.t{padding:10px}
+.hero{display:block;width:100%;max-height:260px;object-fit:cover;border-radius:12px}
+.full{max-height:75vh;object-fit:contain;margin-bottom:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin:8px 0}
+.card.late{border-left:6px solid #d0342c}.card.soon{border-left:6px solid #e69500}
+.mut{color:var(--mut);font-size:.9rem}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+h2{font-size:1.05rem;margin:22px 0 6px}
+dialog{width:min(480px,94vw);border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--txt)}
+dialog::backdrop{background:#0008}
+label{display:block;margin:10px 0;font-size:.9rem}
+input,select,textarea{display:block;width:100%;font:inherit;padding:8px;margin-top:3px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--txt)}
+#crop canvas{display:block;margin:auto;max-width:100%;touch-action:none;cursor:crosshair}
